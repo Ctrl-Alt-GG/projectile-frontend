@@ -2,7 +2,7 @@
   <network-error-overlay :active="networkError"/>
   <b-container fluid>
 
-    <header-row title="Ctrl-Alt-GG 2026" />
+    <header-row title="Ctrl-Alt-GG 2027" />
 
     <b-row class="px-2 py-4">
       <b-col>
@@ -21,7 +21,7 @@
     <b-row class="py-5">
       <hr/>
       <div class="text-center">
-        Ctrl-Alt-GG 2026<br/>
+        Ctrl-Alt-GG 2027<br/>
         <a href="https://ctrl-alt-gg.hu" target="_blank">ctrl-alt-gg.hu</a>
       </div>
     </b-row>
